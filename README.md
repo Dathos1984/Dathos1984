@@ -1,6 +1,6 @@
 # 👋 Hi, I'm David Gilberto Rodríguez Acosta
 
-🎯 **Data Engineer & BI Engineer | Data-Driven Decision Maker | Cloud & Automation Enthusiast**
+🎯 **Data & BI Engineer | Data-Driven Decision Maker | Cloud & Automation Enthusiast**
 
 Welcome to my GitHub! I'm passionate about transforming raw data into strategic insights and building scalable data solutions that drive business performance.
 
