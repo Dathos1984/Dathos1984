@@ -57,7 +57,7 @@ Power BI Finance Dashboard - Executive Summary
 ## 📫 Let's Connect
 
 - [LinkedIn](https://www.linkedin.com/in/dgra/)  
-- [Portfolio Website](https://dathos1984.github.io/data-bi-cv/)  
+- [Portfolio Website](https://dathos1984.github.io/resume/)  
 - Email: uddavidro@gmail.com
 
 ---
